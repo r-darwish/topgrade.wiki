@@ -2,4 +2,4 @@
 2. Clone this repository
 3. Run `cargo run`
 
-If you wish to pass arguments to Topgrade you should pass them after `--`: `cargo run -- -y`
+If you wish to pass arguments to Topgrade you should pass them after `--`: `cargo run -- -v`
